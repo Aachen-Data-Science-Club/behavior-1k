@@ -1,0 +1,5 @@
+.venv
+behavior1k-data/
+
+.env
+.DS_Store
